@@ -1,0 +1,89 @@
+:root {
+    --primary-gold: #d4af37;
+    --dark-bg: #121212;
+    --pointer-color: #ff3e3e;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.main-container {
+    text-align: center;
+}
+
+.wheel-area {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    margin: 20px auto;
+}
+
+.pointer {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+    border-top: 40px solid var(--pointer-color);
+    z-index: 10;
+    filter: drop-shadow(0 2px 5px rgba(0,0,0,0.5));
+}
+
+.wheel-body {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    /* LINKUL TĂU CONVERTIT PENTRU GITHUB/WEB */
+    background-image: url('https://lh3.googleusercontent.com/u/0/d/1JiWZiusbfnmC-EJSmBTFDk3dbKl-3ZTM=w1000-h1000-iv1');
+    background-size: cover;
+    background-position: center;
+    border: 10px solid #3d2b1f; /* Ramă maro închis */
+    box-shadow: 0 0 50px rgba(0,0,0,0.8), inset 0 0 20px rgba(0,0,0,0.5);
+    transition: transform 5s cubic-bezier(0.1, 0, 0.1, 1);
+}
+
+button {
+    margin-top: 30px;
+    padding: 15px 50px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #121212;
+    background-color: var(--primary-gold);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+button:hover {
+    background-color: #f1c40f;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button:disabled {
+    background-color: #444;
+    color: #888;
+    cursor: not-allowed;
+}
+
+#resultDisplay {
+    margin-top: 25px;
+    height: 40px;
+    color: var(--primary-gold);
+}
